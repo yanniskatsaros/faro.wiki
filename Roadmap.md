@@ -8,4 +8,7 @@ The following is a rough guideline of milestones required to achieve a minimum v
 * `faro.database.add_table` will accept various file types, and decide in which parser to use according to the file extension. An optional `parser` keyword argument can be supplied to override the default behavior.
 * Build a set of parsers that will support the `add_table` function. The main emphasis is reading and parsing delimited text files such as CSV, TSV etc. Next priority will be for less common filetypes such as JSON, HTML etc.
 * Each parser will be written in pure Python. However, if the need arises in the future, they can be re-written in Cython (or perhaps even C, or C++ depending on what is easiest to package/deploy for us as developers and install for the end user.)
-* Draw inspiration from the [`pandas` parsers and I/O](https://pandas.pydata.org/pandas-docs/stable/reference/io.html) for future features.
+* Draw inspiration from the following `pandas` documentation pages:
+    - [Parsers and I/O Reference](https://pandas.pydata.org/pandas-docs/stable/reference/io.html)
+    - [`read_csv` Documentation](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html)
+    - [I/O Tools User Guide](https://pandas.pydata.org/pandas-docs/stable/user_guide/io.html)
